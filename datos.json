@@ -1,0 +1,138 @@
+{
+  "programs": [
+    {
+      "Program_ID": 1,
+      "Program_Code": "ING_MUL",
+      "Program_Name": "Ingeniería Multimedia",
+      "Faculty": "Ingeniería",
+      "Program_Director": "Gloria Amparo Contreras",
+      "Total_Credits": 160
+    },
+    {
+      "Program_ID": 2,
+      "Program_Code": "ING_MEC",
+      "Program_Name": "Ingeniería Mecatrónica",
+      "Faculty": "Ingeniería",
+      "Program_Director": "Freddy Alexander Velandia",
+      "Total_Credits": 163
+    }
+  ],
+  "professors": [
+    {
+      "Professor_ID": 1007,
+      "Name": "Christian Benavides Horacio",
+      "Email": "cbenavides@usbbog.edu.co",
+      "Category": "Tiempo Completo",
+      "Status": "Active"
+    },
+    {
+      "Professor_ID": 1007,
+      "Name": "Danny Berceilo Gonzalez",
+      "Email": "dberceilo@usbbog.edu.co",
+      "Category": "Tiempo Completo",
+      "Status": "Active"
+    },
+    {
+      "Professor_ID": 1005,
+      "Name": "Andres Horacio Coral",
+      "Email": "hcoral@usbbog.edu.co",
+      "Category": "Tiempo Completo",
+      "Status": "Active"
+    }
+    ,
+    {
+      "Professor_ID": 1006,
+      "Name": "Sergio Alberto Reyes Gomez",
+      "Email": "sereyes@usbbog.edu.co",
+      "Category": "Tiempo Completo",
+      "Status": "Active"
+    }
+  ],
+  "courses": [
+    {
+      "Course_ID": 3001,
+      "Course_Code": "4005",
+      "Course_Name": "Redes Multimedia",
+      "Course_Credit": 3,
+      "Weekly_Hours": 4,
+      "Program_ID": 1
+    },
+    {
+      "Course_ID": 3002,
+      "Course_Code": "4006",
+      "Course_Name": "Diseño Web",
+      "Course_Credit": 3,
+      "Weekly_Hours": 4,
+      "Program_ID": 1
+    },
+    {
+      "Course_ID": 3003,
+      "Course_Code": "4001",
+      "Course_Name": "Control Moderno",
+      "Course_Credit": 3,
+      "Weekly_Hours": 3,
+      "Program_ID": 2
+    }
+  ],
+  "students": [
+    {
+      "Student_ID": 1006,
+      "Name": "Sergio Alberto Reyes Gomez",
+      "Gender": "Masculino",
+      "Birthdate": "2000-04-05",
+      "Age": 25,
+      "Email": "sereyes@usbbog.edu.co",
+      "State": "Cundinamarca",
+      "City": "Bogotá",
+      "Address": "Carrera 8 #22-13",
+      "Phone_Number": "3017479559",
+      "Program_ID": 1
+    },
+    {
+      "Student_ID": 666,
+      "Name": "maluma",
+      "Gender": "Femenino",
+      "Birthdate": "1999-12-05",
+      "Age": 26,
+      "Email": "mlourdes@usbbog.edu.co",
+      "State": "Valle del Cauca",
+      "City": "Cali",
+      "Address": "Calle 7 #22-45",
+      "Phone_Number": "3021345678",
+      "Program_ID": 4
+    },
+
+     {
+      "Student_ID": 1002,
+      "Name": "Luisa Fernanda Gonzalez Guevara",
+      "Gender": "Femenino",
+      "Birthdate": "2004-09-07",
+      "Age": 21,
+      "Email": "lfgonzalez@usbbog.edu.co",
+      "State": "Cundinamarca",
+      "City": "Bogota",
+      "Address": "Calle 7 #22-45",
+      "Phone_Number": "3021345678",
+      "Program_ID": 3
+    }
+  ],
+  "enrollments": [
+    {
+      "Student_ID": 1004,
+      "Course_ID": 3001,
+      "Professor_ID": 1001,
+      "Academic_Period": "2025-I",
+      "Enrollment_Status": "Active",
+      "Average_Grade": 4.5
+    },
+    {
+      "Enrollment_ID": 2,
+      "Student_ID": 2,
+      "Professor_ID": 1002,
+      "Academic_Period": "2025-I",
+      "Enrollment_Status": "Active"
+     
+    }
+  ]
+}
+ 

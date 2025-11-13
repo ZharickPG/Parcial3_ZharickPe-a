@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Base de Datos - Universidad</title>
+  <style>
+
+  </style>
+</head>
+<body>
+  <h1> Base de Datos - Uni san buena -me dio pereza meter a todos pipipi</h1>
+ 
+  <h2 id="toggleStudents">▶ Estudiantes</h2>
+  <table id="studentsTable">
+    <thead>
+      <tr>
+        <th>ID</th><th>Nombre</th><th>Email</th><th>Programa</th><th>Ciudad</th><th>Edad</th>
+      </tr>
+    </thead>
+    <tbody id="students"></tbody>
+  </table>
+ 
+  <h2 id="toggleProfessors">▶ Profesores</h2>
+  <table id="professorsTable">
+    <thead>
+      <tr>
+        <th>ID</th><th>Nombre</th><th>Email</th><th>Categoría</th><th>Estado</th>
+      </tr>
+    </thead>
+    <tbody id="professors"></tbody>
+  </table>
+ 
+  <script>
+    function toggleTable(headerId, tableId) {
+      const header = document.getElementById(headerId);
+      const table = document.getElementById(tableId);
+      header.addEventListener('click', () => {
+        const isHidden = table.style.display === 'none';
+        table.style.display = isHidden ? 'table' : 'none';
+        header.textContent = (isHidden ? '▼ ' : '▶ ') + header.textContent.slice(2);
+      });
+    }
+ 
+   
+    fetch('datos.json')
+      .then(response => response.json())
+      .then(data => {
+        const studentTable = document.getElementById('students');
+        const profTable = document.getElementById('professors');
+ 
+        // los estudiantes
+        data.students.forEach(s => {
+          const row = `<tr>
+            <td>${s.Student_ID}</td>
+            <td>${s.Name}</td>
+            <td>${s.Email}</td>
+            <td>${s.Program_ID}</td>
+            <td>${s.City}</td>
+            <td>${s.Age}</td>
+          </tr>`;
+          studentTable.innerHTML += row;
+        });
+ 
+        // profes
+        data.professors.forEach(p => {
+          const row = `<tr>
+            <td>${p.Professor_ID}</td>
+            <td>${p.Name}</td>
+            <td>${p.Email}</td>
+            <td>${p.Category}</td>
+            <td>${p.Status}</td>
+          </tr>`;
+          profTable.innerHTML += row;
+        });
+ 
+       
+        toggleTable('toggleStudents', 'studentsTable');
+        toggleTable('toggleProfessors', 'professorsTable');
+      });
+  </script>
+</body>
+</html>
